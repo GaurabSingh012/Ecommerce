@@ -1,0 +1,56 @@
+# ---------------------------------
+# 1. DEPENDENCIES
+# ---------------------------------
+
+# Node.js dependencies: ignore the 'node_modules' folder in all locations
+# This handles: /node_modules, /client/node_modules, and /server/node_modules
+**/node_modules
+.pnpm-store
+
+# ---------------------------------
+# 2. BUILD ARTIFACTS
+# ---------------------------------
+
+# Production build output from the React app
+/client/build
+/client/dist
+
+# Build output from a compiled server or temporary files (e.g., Babel/TypeScript)
+/server/dist
+/server/out
+
+# General ignored file types (like temporary build files)
+*.tsbuildinfo
+.eslintcache
+
+# ---------------------------------
+# 3. SENSITIVE/ENVIRONMENT FILES
+# ---------------------------------
+
+# Environment variables (ALWAYS IGNORE THESE! 🔒)
+.env
+.env.*
+server/.env
+client/.env
+
+# Local run/log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ---------------------------------
+# 4. OS AND IDE FILES
+# ---------------------------------
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# WebStorm/IntelliJ
+.idea/
