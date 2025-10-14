@@ -7,6 +7,7 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   server: {
+    host: '0.0.0.0',
     // CRITICAL: Proxy setup to forward API requests to the Node.js server
     proxy: {
       '/api': {
