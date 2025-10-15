@@ -8,6 +8,10 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   server: {
     host: '0.0.0.0',
+
+    // ✅ Allow requests from AWS Load Balancer domain
+    allowedHosts: ['react-lb-702617357.ap-south-1.elb.amazonaws.com'],
+
     // CRITICAL: Proxy setup to forward API requests to the Node.js server
     proxy: {
       '/api': {
